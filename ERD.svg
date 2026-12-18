@@ -1,0 +1,251 @@
+<svg class="erd" viewBox="0 0 1180 800" xmlns="http://www.w3.org/2000/svg" font-family="Manrope, 'Segoe UI', sans-serif">
+<defs>
+<marker id="m-one" viewBox="0 0 20 16" refX="20" refY="8" markerWidth="20" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M11 2V14M15 2V14" stroke="#5a4030" stroke-width="1.3" fill="none"/></marker>
+<marker id="m-zone" viewBox="0 0 20 16" refX="20" refY="8" markerWidth="20" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M15 2V14" stroke="#5a4030" stroke-width="1.3"/><circle cx="8" cy="8" r="3.4" fill="#fff" stroke="#5a4030" stroke-width="1.3"/></marker>
+<marker id="m-many" viewBox="0 0 20 16" refX="20" refY="8" markerWidth="20" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M20 1.5L11 8L20 14.5M11 8H20M7 2V14" stroke="#5a4030" stroke-width="1.3" fill="none"/></marker>
+<marker id="m-zmany" viewBox="0 0 20 16" refX="20" refY="8" markerWidth="20" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M20 1.5L11 8L20 14.5M11 8H20" stroke="#5a4030" stroke-width="1.3" fill="none"/><circle cx="6" cy="8" r="3.4" fill="#fff" stroke="#5a4030" stroke-width="1.3"/></marker>
+<linearGradient id="hd" x1="0" x2="1"><stop offset="0" stop-color="#4a2c17"/><stop offset="1" stop-color="#a8743f"/></linearGradient>
+</defs>
+<style>
+.et{font:700 11.5px Manrope,'Segoe UI',sans-serif}.ec{font:500 10px Manrope,'Segoe UI',sans-serif;fill:#2b1a10}.ec.pk{font-weight:700;text-decoration:underline}
+.ek{font:800 7.5px Manrope,'Segoe UI',sans-serif;fill:#8f7562;letter-spacing:.04em}.ek.kpk{fill:#8b5a2b}.ek.kuq{fill:#4f7a2e}
+.bn{font:800 8.5px Manrope,'Segoe UI',sans-serif;fill:#fff}.lg,.kt{font:500 10px Manrope,'Segoe UI',sans-serif;fill:#2b1a10}
+.kn{font:800 9.5px Manrope,'Segoe UI',sans-serif;fill:#8b5a2b}.kc{font:700 9.5px Manrope,'Segoe UI',sans-serif;fill:#5a4030}.lh{font:700 10.5px Manrope,'Segoe UI',sans-serif;fill:#5a4030}
+</style>
+<path d="M190,72.75 H216 V103.75 H262" fill="none" stroke="#fff" stroke-width="6"/><path d="M190,72.75 H216 V103.75 H262" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M347,322 V287.5" fill="none" stroke="#fff" stroke-width="6"/><path d="M347,322 V287.5" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M262,272.75 H190" fill="none" stroke="#fff" stroke-width="6"/><path d="M262,272.75 H190" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zone)"/>
+<path d="M432,72.75 H504" fill="none" stroke="#fff" stroke-width="6"/><path d="M432,72.75 H504" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M432,228.25 H504" fill="none" stroke="#fff" stroke-width="6"/><path d="M432,228.25 H504" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M432,134 H712 V68.25 H746" fill="none" stroke="#fff" stroke-width="6"/><path d="M432,134 H712 V68.25 H746" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M432,158 H700 V214.25 H746" fill="none" stroke="#fff" stroke-width="6"/><path d="M432,158 H700 V214.25 H746" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M988,52.75 H916" fill="none" stroke="#fff" stroke-width="6"/><path d="M988,52.75 H916" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M988,112 H956 V468.25 H916" fill="none" stroke="#fff" stroke-width="6"/><path d="M988,112 H956 V468.25 H916" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M746,452.75 H728 V198.75 H746" fill="none" stroke="#fff" stroke-width="6"/><path d="M746,452.75 H728 V198.75 H746" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-many)"/>
+<path d="M831,258.5 V300" fill="none" stroke="#fff" stroke-width="6"/><path d="M831,258.5 V300" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zone)"/>
+<path d="M1073,190 V128" fill="none" stroke="#fff" stroke-width="6"/><path d="M1073,190 V128" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zone)"/>
+<path d="M988,290.25 H674" fill="none" stroke="#fff" stroke-width="6"/><path d="M988,290.25 H674" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M1120,329 V628 H690 V590.75 H674" fill="none" stroke="#fff" stroke-width="6"/><path d="M1120,329 V628 H690 V590.75 H674" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M674,451.25 H710 V499.25 H746" fill="none" stroke="#fff" stroke-width="6"/><path d="M674,451.25 H710 V499.25 H746" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-zone)" marker-end="url(#m-zmany)"/>
+<path d="M504,404.75 H468 V476.75 H432" fill="none" stroke="#fff" stroke-width="6"/><path d="M504,404.75 H468 V476.75 H432" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<path d="M300,399 V444" fill="none" stroke="#fff" stroke-width="6"/><path d="M300,399 V444" fill="none" stroke="#5a4030" stroke-width="1.3" marker-start="url(#m-one)" marker-end="url(#m-zmany)"/>
+<g><rect x="20" y="40" width="170" height="154.5" rx="7" fill="#fff" stroke="#e2d2bd" stroke-width="1.2"/>
+<path d="M20,64 V47 q0,-7 7,-7 H183 q7,0 7,7 V64 Z" fill="url(#hd)"/>
+<text x="30" y="56" class="et" fill="#fff">supplier</text>
+<text x="30" y="76.25" class="ec pk">supplier_id</text>
+<text x="181" y="76.25" class="ek kpk" text-anchor="end">PK</text>
+<text x="30" y="91.75" class="ec">name</text>
+<text x="181" y="91.75" class="ek kuq" text-anchor="end">UQ</text>
+<text x="30" y="107.25" class="ec">city</text>
+<text x="30" y="122.75" class="ec">country</text>
+<text x="30" y="138.25" class="ec">contact_name</text>
+<text x="30" y="153.75" class="ec">email</text>
+<text x="181" y="153.75" class="ek kuq" text-anchor="end">UQ</text>
+<text x="30" y="169.25" class="ec">phone</text>
+<text x="30" y="184.75" class="ec">lead_days</text>
+</g>
+<g><rect x="20" y="240" width="170" height="123.5" rx="7" fill="#fff" stroke="#e2d2bd" stroke-width="1.2"/>
+<path d="M20,264 V247 q0,-7 7,-7 H183 q7,0 7,7 V264 Z" fill="url(#hd)"/>
+<text x="30" y="256" class="et" fill="#fff">drink</text>
+<text x="30" y="276.25" class="ec pk">product_id</text>
+<text x="181" y="276.25" class="ek kpk" text-anchor="end">PK FK</text>
+<text x="30" y="291.75" class="ec">serving</text>
+<text x="30" y="307.25" class="ec">size_ml</text>
+<text x="30" y="322.75" class="ec">milk</text>
+<text x="30" y="338.25" class="ec">sweetness</text>
+<text x="30" y="353.75" class="ec">caffeine_mg</text>
+</g>
+<g><rect x="262" y="40" width="170" height="247.5" rx="7" fill="#fff" stroke="#e2d2bd" stroke-width="1.2"/>
+<path d="M262,64 V47 q0,-7 7,-7 H425 q7,0 7,7 V64 Z" fill="url(#hd)"/>
+<text x="272" y="56" class="et" fill="#fff">product</text>
+<text x="272" y="76.25" class="ec pk">product_id</text>
+<text x="423" y="76.25" class="ek kpk" text-anchor="end">PK</text>
+<text x="272" y="91.75" class="ec">name</text>
+<text x="272" y="107.25" class="ec">supplier_id</text>
+<text x="423" y="107.25" class="ek" text-anchor="end">FK</text>
+<text x="272" y="122.75" class="ec">category_id</text>
+<text x="423" y="122.75" class="ek" text-anchor="end">FK</text>
+<text x="272" y="138.25" class="ec">calories</text>
+<text x="272" y="153.75" class="ec">description</text>
+<text x="272" y="169.25" class="ec">image_file</text>
+<text x="272" y="184.75" class="ec">accent_hex</text>
+<text x="272" y="200.25" class="ec">price</text>
+<text x="272" y="215.75" class="ec">stock_qty</text>
+<text x="272" y="231.25" class="ec">reorder_level</text>
+<text x="272" y="246.75" class="ec">reorder_qty</text>
+<text x="272" y="262.25" class="ec">is_active</text>
+<text x="272" y="277.75" class="ec">created_at</text>
+</g>
+<g><rect x="262" y="322" width="170" height="77" rx="7" fill="#fff" stroke="#e2d2bd" stroke-width="1.2"/>
+<path d="M262,346 V329 q0,-7 7,-7 H425 q7,0 7,7 V346 Z" fill="url(#hd)"/>
+<text x="272" y="338" class="et" fill="#fff">category</text>
+<text x="272" y="358.25" class="ec pk">category_id</text>
+<text x="423" y="358.25" class="ek kpk" text-anchor="end">PK</text>
+<text x="272" y="373.75" class="ec">name</text>
+<text x="423" y="373.75" class="ek kuq" text-anchor="end">UQ</text>
+<text x="272" y="389.25" class="ec">description</text>
+</g>
+<g><rect x="262" y="444" width="170" height="61.5" rx="7" fill="#fff" stroke="#d4b08a" stroke-width="1.2"/>
+<path d="M262,468 V451 q0,-7 7,-7 H425 q7,0 7,7 V468 Z" fill="#f4e8d8"/>
+<text x="272" y="460" class="et" fill="#8b5a2b">promo_category</text>
+<text x="272" y="480.25" class="ec pk">promo_id</text>
+<text x="423" y="480.25" class="ek kpk" text-anchor="end">PK FK</text>
+<text x="272" y="495.75" class="ec pk">category_id</text>
+<text x="423" y="495.75" class="ek kpk" text-anchor="end">PK FK</text>
+</g>
+<g><rect x="504" y="40" width="170" height="77" rx="7" fill="#fff" stroke="#d4b08a" stroke-width="1.2"/>
+<path d="M504,64 V47 q0,-7 7,-7 H667 q7,0 7,7 V64 Z" fill="#f4e8d8"/>
+<text x="514" y="56" class="et" fill="#8b5a2b">product_spec</text>
+<text x="514" y="76.25" class="ec pk">product_id</text>
+<text x="665" y="76.25" class="ek kpk" text-anchor="end">PK FK</text>
+<text x="514" y="91.75" class="ec pk">label</text>
+<text x="665" y="91.75" class="ek kpk" text-anchor="end">PK</text>
+<text x="514" y="107.25" class="ec">value</text>
+</g>
+<g><rect x="504" y="180" width="170" height="154.5" rx="7" fill="#fff" stroke="#e2d2bd" stroke-width="1.2"/>
+<path d="M504,204 V187 q0,-7 7,-7 H667 q7,0 7,7 V204 Z" fill="url(#hd)"/>
+<text x="514" y="196" class="et" fill="#fff">supplier_order</text>
+<text x="514" y="216.25" class="ec pk">supplier_order_id</text>
+<text x="665" y="216.25" class="ek kpk" text-anchor="end">PK</text>
+<text x="514" y="231.75" class="ec">product_id</text>
+<text x="665" y="231.75" class="ek" text-anchor="end">FK</text>
+<text x="514" y="247.25" class="ec">quantity</text>
+<text x="514" y="262.75" class="ec">status</text>
+<text x="514" y="278.25" class="ec">placed_at</text>
+<text x="514" y="293.75" class="ec">placed_by</text>
+<text x="665" y="293.75" class="ek" text-anchor="end">FK</text>
+<text x="514" y="309.25" class="ec">resolved_at</text>
+<text x="514" y="324.75" class="ec">resolved_by</text>
+<text x="665" y="324.75" class="ek" text-anchor="end">FK</text>
+</g>
+<g><rect x="504" y="372" width="170" height="247.5" rx="7" fill="#fff" stroke="#e2d2bd" stroke-width="1.2"/>
+<path d="M504,396 V379 q0,-7 7,-7 H667 q7,0 7,7 V396 Z" fill="url(#hd)"/>
+<text x="514" y="388" class="et" fill="#fff">promo_code</text>
+<text x="514" y="408.25" class="ec pk">promo_id</text>
+<text x="665" y="408.25" class="ek kpk" text-anchor="end">PK</text>
+<text x="514" y="423.75" class="ec">code</text>
+<text x="665" y="423.75" class="ek kuq" text-anchor="end">UQ</text>
+<text x="514" y="439.25" class="ec">description</text>
+<text x="514" y="454.75" class="ec">discount_type</text>
+<text x="514" y="470.25" class="ec">discount_value</text>
+<text x="514" y="485.75" class="ec">min_order_total</text>
+<text x="514" y="501.25" class="ec">max_uses</text>
+<text x="514" y="516.75" class="ec">one_per_customer</text>
+<text x="514" y="532.25" class="ec">first_order_only</text>
+<text x="514" y="547.75" class="ec">starts_at</text>
+<text x="514" y="563.25" class="ec">ends_at</text>
+<text x="514" y="578.75" class="ec">is_active</text>
+<text x="514" y="594.25" class="ec">created_by</text>
+<text x="665" y="594.25" class="ek" text-anchor="end">FK</text>
+<text x="514" y="609.75" class="ec">created_at</text>
+</g>
+<g><rect x="746" y="20" width="170" height="92.5" rx="7" fill="#fff" stroke="#d4b08a" stroke-width="1.2"/>
+<path d="M746,44 V27 q0,-7 7,-7 H909 q7,0 7,7 V44 Z" fill="#f4e8d8"/>
+<text x="756" y="36" class="et" fill="#8b5a2b">cart_item</text>
+<text x="756" y="56.25" class="ec pk">customer_id</text>
+<text x="907" y="56.25" class="ek kpk" text-anchor="end">PK FK</text>
+<text x="756" y="71.75" class="ec pk">product_id</text>
+<text x="907" y="71.75" class="ek kpk" text-anchor="end">PK FK</text>
+<text x="756" y="87.25" class="ec">quantity</text>
+<text x="756" y="102.75" class="ec">added_at</text>
+</g>
+<g><rect x="746" y="166" width="170" height="92.5" rx="7" fill="#fff" stroke="#d4b08a" stroke-width="1.2"/>
+<path d="M746,190 V173 q0,-7 7,-7 H909 q7,0 7,7 V190 Z" fill="#f4e8d8"/>
+<text x="756" y="182" class="et" fill="#8b5a2b">order_item</text>
+<text x="756" y="202.25" class="ec pk">order_id</text>
+<text x="907" y="202.25" class="ek kpk" text-anchor="end">PK FK</text>
+<text x="756" y="217.75" class="ec pk">product_id</text>
+<text x="907" y="217.75" class="ek kpk" text-anchor="end">PK FK</text>
+<text x="756" y="233.25" class="ec">quantity</text>
+<text x="756" y="248.75" class="ec">unit_price</text>
+</g>
+<g><rect x="746" y="300" width="170" height="61.5" rx="7" fill="#fff" stroke="#d4b08a" stroke-width="1.2"/>
+<path d="M746,324 V307 q0,-7 7,-7 H909 q7,0 7,7 V324 Z" fill="#f4e8d8"/>
+<text x="756" y="316" class="et" fill="#8b5a2b">loyalty_reward</text>
+<text x="756" y="336.25" class="ec pk">order_id</text>
+<text x="907" y="336.25" class="ek kpk" text-anchor="end">PK FK</text>
+<text x="756" y="351.75" class="ec">product_id</text>
+<text x="907" y="351.75" class="ek" text-anchor="end">FK</text>
+</g>
+<g><rect x="746" y="420" width="170" height="185.5" rx="7" fill="#fff" stroke="#e2d2bd" stroke-width="1.2"/>
+<path d="M746,444 V427 q0,-7 7,-7 H909 q7,0 7,7 V444 Z" fill="url(#hd)"/>
+<text x="756" y="436" class="et" fill="#fff">customer_order</text>
+<text x="756" y="456.25" class="ec pk">order_id</text>
+<text x="907" y="456.25" class="ek kpk" text-anchor="end">PK</text>
+<text x="756" y="471.75" class="ec">customer_id</text>
+<text x="907" y="471.75" class="ek" text-anchor="end">FK</text>
+<text x="756" y="487.25" class="ec">placed_at</text>
+<text x="756" y="502.75" class="ec">promo_id</text>
+<text x="907" y="502.75" class="ek" text-anchor="end">FK</text>
+<text x="756" y="518.25" class="ec">discount_amount</text>
+<text x="756" y="533.75" class="ec">ship_street</text>
+<text x="756" y="549.25" class="ec">ship_city</text>
+<text x="756" y="564.75" class="ec">ship_country</text>
+<text x="756" y="580.25" class="ec">card_holder</text>
+<text x="756" y="595.75" class="ec">card_last4</text>
+</g>
+<g><rect x="988" y="20" width="170" height="108" rx="7" fill="#fff" stroke="#e2d2bd" stroke-width="1.2"/>
+<path d="M988,44 V27 q0,-7 7,-7 H1151 q7,0 7,7 V44 Z" fill="url(#hd)"/>
+<text x="998" y="36" class="et" fill="#fff">customer</text>
+<text x="998" y="56.25" class="ec pk">customer_id</text>
+<text x="1149" y="56.25" class="ek kpk" text-anchor="end">PK FK</text>
+<text x="998" y="71.75" class="ec">phone</text>
+<text x="998" y="87.25" class="ec">street</text>
+<text x="998" y="102.75" class="ec">city</text>
+<text x="998" y="118.25" class="ec">country</text>
+</g>
+<g><rect x="988" y="190" width="170" height="139" rx="7" fill="#fff" stroke="#e2d2bd" stroke-width="1.2"/>
+<path d="M988,214 V197 q0,-7 7,-7 H1151 q7,0 7,7 V214 Z" fill="url(#hd)"/>
+<text x="998" y="206" class="et" fill="#fff">account</text>
+<text x="998" y="226.25" class="ec pk">account_id</text>
+<text x="1149" y="226.25" class="ek kpk" text-anchor="end">PK</text>
+<text x="998" y="241.75" class="ec">email</text>
+<text x="1149" y="241.75" class="ek kuq" text-anchor="end">UQ</text>
+<text x="998" y="257.25" class="ec">password_hash</text>
+<text x="998" y="272.75" class="ec">role</text>
+<text x="998" y="288.25" class="ec">first_name</text>
+<text x="998" y="303.75" class="ec">last_name</text>
+<text x="998" y="319.25" class="ec">created_at</text>
+</g>
+<g><rect x="206" y="80.75" width="20" height="15" rx="7.5" fill="#2b1a10"/><text x="216" y="91.35" class="bn" text-anchor="middle">1</text></g>
+<g><rect x="337" y="297.25" width="20" height="15" rx="7.5" fill="#2b1a10"/><text x="347" y="307.85" class="bn" text-anchor="middle">2</text></g>
+<g><rect x="216" y="265.25" width="20" height="15" rx="7.5" fill="#2b1a10"/><text x="226" y="275.85" class="bn" text-anchor="middle">3</text></g>
+<g><rect x="458" y="65.25" width="20" height="15" rx="7.5" fill="#2b1a10"/><text x="468" y="75.85" class="bn" text-anchor="middle">4</text></g>
+<g><rect x="458" y="220.75" width="20" height="15" rx="7.5" fill="#2b1a10"/><text x="468" y="231.35" class="bn" text-anchor="middle">5</text></g>
+<g><rect x="588" y="126.5" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="600" y="137.1" class="bn" text-anchor="middle">7b</text></g>
+<g><rect x="588" y="150.5" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="600" y="161.1" class="bn" text-anchor="middle">9b</text></g>
+<g><rect x="940" y="45.25" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="952" y="55.85" class="bn" text-anchor="middle">7a</text></g>
+<g><rect x="946" y="352.5" width="20" height="15" rx="7.5" fill="#2b1a10"/><text x="956" y="363.1" class="bn" text-anchor="middle">8</text></g>
+<g><rect x="716" y="392.5" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="728" y="403.1" class="bn" text-anchor="middle">9a</text></g>
+<g><rect x="819" y="262.5" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="831" y="273.1" class="bn" text-anchor="middle">14</text></g>
+<g><rect x="1061" y="151.5" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="1073" y="162.1" class="bn" text-anchor="middle">10</text></g>
+<g><rect x="700" y="282.75" width="20" height="15" rx="7.5" fill="#2b1a10"/><text x="710" y="293.35" class="bn" text-anchor="middle">6</text></g>
+<g><rect x="1108" y="452.5" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="1120" y="463.1" class="bn" text-anchor="middle">11</text></g>
+<g><rect x="698" y="467.75" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="710" y="478.35" class="bn" text-anchor="middle">12</text></g>
+<g><rect x="456" y="433.25" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="468" y="443.85" class="bn" text-anchor="middle">13a</text></g>
+<g><rect x="288" y="414" width="24" height="15" rx="7.5" fill="#2b1a10"/><text x="300" y="424.6" class="bn" text-anchor="middle">13b</text></g>
+<text x="24" y="452" class="lh">Notation (crow's foot)</text>
+<path d="M24,472 H76" stroke="#5a4030" stroke-width="1.3" marker-end="url(#m-one)"/><text x="88" y="475.5" class="lg">exactly one</text>
+<path d="M24,491 H76" stroke="#5a4030" stroke-width="1.3" marker-end="url(#m-zone)"/><text x="88" y="494.5" class="lg">zero or one</text>
+<path d="M24,510 H76" stroke="#5a4030" stroke-width="1.3" marker-end="url(#m-many)"/><text x="88" y="513.5" class="lg">one or many</text>
+<path d="M24,529 H76" stroke="#5a4030" stroke-width="1.3" marker-end="url(#m-zmany)"/><text x="88" y="532.5" class="lg">zero or many</text>
+<rect x="24" y="547" width="54" height="13" rx="3" fill="#f4e8d8" stroke="#d4b08a"/><text x="88" y="557" class="lg">associative or weak entity</text>
+<rect x="24" y="568" width="54" height="13" rx="3" fill="url(#hd)"/><text x="88" y="578" class="lg">entity</text>
+<text x="24" y="602" class="lg"><tspan font-weight="800" fill="#8b5a2b">PK</tspan> primary key (underlined)</text>
+<text x="24" y="618" class="lg"><tspan font-weight="800" fill="#8f7562">FK</tspan> foreign key · <tspan font-weight="800" fill="#4f7a2e">UQ</tspan> unique</text>
+<text x="262" y="652" class="lh">Relationships</text>
+<text x="262" y="671" class="kn">1</text><text x="300" y="671" class="kt">supplier supplies product</text><text x="690" y="671" class="kc" text-anchor="end">1 : N</text>
+<text x="262" y="688.5" class="kn">2</text><text x="300" y="688.5" class="kt">category groups product</text><text x="690" y="688.5" class="kc" text-anchor="end">1 : N</text>
+<text x="262" y="706" class="kn">3</text><text x="300" y="706" class="kt">product is a ready drink (specialisation)</text><text x="690" y="706" class="kc" text-anchor="end">1 : 0..1</text>
+<text x="262" y="723.5" class="kn">4</text><text x="300" y="723.5" class="kt">product has product_spec (multi-valued)</text><text x="690" y="723.5" class="kc" text-anchor="end">1 : N</text>
+<text x="262" y="741" class="kn">5</text><text x="300" y="741" class="kt">product is restocked by supplier_order</text><text x="690" y="741" class="kc" text-anchor="end">1 : N</text>
+<text x="262" y="758.5" class="kn">6</text><text x="300" y="758.5" class="kt">admin account places / resolves supplier_order</text><text x="690" y="758.5" class="kc" text-anchor="end">1 : N</text>
+<text x="262" y="776" class="kn">7a/b</text><text x="300" y="776" class="kt">customer keeps product in cart, via cart_item</text><text x="690" y="776" class="kc" text-anchor="end">M : N</text>
+<text x="724" y="671" class="kn">8</text><text x="762" y="671" class="kt">customer places customer_order</text><text x="1152" y="671" class="kc" text-anchor="end">1 : N</text>
+<text x="724" y="688.5" class="kn">9a/b</text><text x="762" y="688.5" class="kt">customer_order contains product, via order_item</text><text x="1152" y="688.5" class="kc" text-anchor="end">M : N</text>
+<text x="724" y="706" class="kn">10</text><text x="762" y="706" class="kt">account is a customer (specialisation)</text><text x="1152" y="706" class="kc" text-anchor="end">1 : 1</text>
+<text x="724" y="723.5" class="kn">11</text><text x="762" y="723.5" class="kt">admin account creates promo_code</text><text x="1152" y="723.5" class="kc" text-anchor="end">1 : N</text>
+<text x="724" y="741" class="kn">12</text><text x="762" y="741" class="kt">promo_code is applied to customer_order</text><text x="1152" y="741" class="kc" text-anchor="end">1 : N</text>
+<text x="724" y="758.5" class="kn">13a/b</text><text x="762" y="758.5" class="kt">promo_code covers category, via promo_category</text><text x="1152" y="758.5" class="kc" text-anchor="end">M : N</text>
+<text x="724" y="776" class="kn">14</text><text x="762" y="776" class="kt">order_item line is the free coffee (loyalty_reward)</text><text x="1152" y="776" class="kc" text-anchor="end">1 : 0..1</text>
+</svg>
