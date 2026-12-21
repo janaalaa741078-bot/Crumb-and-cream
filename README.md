@@ -56,7 +56,7 @@ T1–T13 are the [triggers](#triggers) listed under Database design.
 
 ![Entity-relationship diagram](ERD.png)
 
-The diagram uses crow's-foot notation. Light boxes are associative or weak entities. A larger version that stays sharp when zoomed is in [ERD.svg](ERD.svg).
+The diagram uses crow's-foot notation and shows the 14 tables and 18 foreign keys of `cafe_store`. Table colours group them into accounts, shopping and orders, stock, and catalogue. A larger version that stays sharp when zoomed is in [ERD.svg](ERD.svg), and the editable draw.io file is [ERD.drawio](ERD.drawio).
 
 ## Database design
 
@@ -232,7 +232,7 @@ Every other sample customer in `database_DML.sql` also uses `Cream#2026`.
 | `report.pdf` | Project report: features, ERD, schema, normalization, constraints, triggers, transactions, report queries, every screen, and team roles |
 | `database_DDL.sql` | Creates the database, constraints, views, triggers and checkout procedure |
 | `database_DML.sql` | Sample data: 6 suppliers, 4 categories, 28 products (16 drinks), 18 accounts, 240 past orders with 29 free coffees taken, and 5 promo codes |
-| `ERD.png`, `ERD.svg` | Entity–relationship diagram |
+| `ERD.png`, `ERD.svg`, `ERD.drawio` | Entity–relationship diagram (image, scalable version, editable draw.io file) |
 | `screenshots/` | 41 screenshots of the website: 27 on a computer, 8 on a phone and 6 of the opening film |
 | `website/client/` | React front end; product photos are in `website/client/public/menu/` |
 | `website/server/` | Node.js + Express API |
