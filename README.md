@@ -236,7 +236,6 @@ Every other sample customer in `database_DML.sql` also uses `Cream#2026`.
 | `website/server/` | Node.js + Express API |
 | `website/shared/` | Validation rules used by the page and the server |
 | `website/.env.example` | Template for the database settings |
-| `PHOTO-CREDITS.md` | Where the product photos come from |
 | `START HERE.txt`, the `.bat` files, `scripts/` | Run the site on Windows or put it online with a double-click |
 
 ## Screenshots
