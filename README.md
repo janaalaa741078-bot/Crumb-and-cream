@@ -32,8 +32,6 @@ Customers search and filter the menu, fill a cart, pay by card and collect **loy
 | Jana Alaa | 2304024 | Database logic and data | The 20 triggers, the `sp_checkout` transaction and the loyalty card rules; the report queries; the sample data in `database_DML.sql`; report sections 6–7 |
 | Raneem Ahmad | 2304016 | Website and testing | The Express API and the React shop and admin dashboard; the opening film; putting the site online on Railway; the screenshots, this README and report sections 2, 8 and 9 |
 
-**Help from outside the team and AI tools:** Two product photos (`iced-vanilla-matcha-latte.jpg` and `regular-coffee.jpg`) were made with Figma's image AI; see [PHOTO-CREDITS.md](PHOTO-CREDITS.md). Claude (an AI assistant) helped write this README and the report.
-
 ## Features
 
 T1–T13 are the [triggers](#triggers) listed under Database design.
