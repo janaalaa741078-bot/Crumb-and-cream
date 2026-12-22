@@ -54,7 +54,7 @@ T1–T13 are the [triggers](#triggers) listed under Database design.
 
 ![Entity-relationship diagram](ERD.png)
 
-The diagram uses crow's-foot notation and shows the 14 tables and 18 foreign keys of `cafe_store`. Table colours group them into accounts, shopping and orders, stock, and catalogue. A larger version that stays sharp when zoomed is in [ERD.svg](ERD.svg), and the editable draw.io file is [ERD.drawio](ERD.drawio).
+The diagram uses Chen notation: rectangles are entities, diamonds are relationships and ovals are attributes, with keys underlined. PRODUCT_SPEC is a weak entity (double rectangle) with its identifying relationship HAS_SPEC (double diamond). Dashed ovals are derived attributes, double lines show total participation, and 1, N and M give the cardinality ratio. It shows the 10 entities and 15 relationships behind the 14 tables and 18 foreign keys of `cafe_store`. The M:N relationships IN_CART, CONTAINS and APPLIES_TO become the tables `cart_item`, `order_item` and `promo_category`, and FREE_COFFEE becomes `loyalty_reward`. A larger version that stays sharp when zoomed is in [ERD.svg](ERD.svg), and the editable draw.io file is [ERD.drawio](ERD.drawio).
 
 ## Database design
 
